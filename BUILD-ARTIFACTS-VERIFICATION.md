@@ -5,7 +5,7 @@
 | Archive | ZIP entries | Notable file counts |
 |---|---:|---|
 | `CDR.zip` | 306 | 20 `.cs`, 5 `.csproj`, 1 `.sln`, 18 `.exe`, 42 `.pdb` |
-| `WS(1).zip` | 367 | 64 `.cs`, 6 `.csproj`, 1 `.sln`, 64 `.pdb`, 68 `.dll` |
+| `WS.zip` | 367 | 64 `.cs`, 6 `.csproj`, 1 `.sln`, 64 `.pdb`, 68 `.dll` |
 
 Counts include repeated build outputs, copied dependencies and files under `bin`/`obj`; they are not counts of unique modules authored by the developer.
 
