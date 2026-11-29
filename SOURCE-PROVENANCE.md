@@ -7,13 +7,13 @@ Two archives were supplied for this evidence review.
 | Archive | Size | SHA-256 | Contents |
 |---|---:|---|---|
 | `CDR.zip` | 9,298,359 bytes | `0f73607c137baefc66d795791af5b6fd7868df1a690efa900ab9342ea15c7833` | Application projects, solution, executable outputs, PDBs, configuration and dependencies |
-| `WS(1).zip` | 9,001,970 bytes | `112ea453eccdebc8a0537176b005df024833532f151c439b2e14c221fbe2d189` | CDR domain/application source, shared utility source, project files, PDBs and dependencies |
+| `WS.zip` | 9,001,970 bytes | `112ea453eccdebc8a0537176b005df024833532f151c439b2e14c221fbe2d189` | CDR domain/application source, shared utility source, project files, PDBs and dependencies |
 
 The hashes identify the exact archive copies reviewed. They do not independently establish authorship, original creation date or production deployment.
 
 ## Source archive coverage
 
-The `WS(1).zip` archive includes source files for `WS.CDR`, `WS.CDR.App`, and shared libraries. Notable implementation files include:
+The `WS.zip` archive includes source files for `WS.CDR`, `WS.CDR.App`, and shared libraries. Notable implementation files include:
 
 - `WS/WS.CDR/Parser.cs`
 - `WS/WS.CDR/Phone.cs`
