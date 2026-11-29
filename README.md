@@ -29,9 +29,9 @@ The implementation is a modular C#/.NET Framework 4.8 solution. The supplied sou
 
 ## Applicant's role
 
-**Sole Developer — Software Development, Data Integration & Analytics.**
+**Software Developer / Data Integration Specialist (Sole Developer).**
 
-The applicant states that they independently designed, implemented and maintained the system's software components and end-to-end data workflow. Responsibilities included CDR ingestion, source-specific parsing, data normalization and transformation, call-traffic analysis, dial-peer optimization, report generation, and preparing prioritized groups of phone numbers for the operator's workflow.
+The applicant independently designed, implemented and maintained the system's software components and end-to-end data workflow. Responsibilities included CDR ingestion, source-specific parsing, data normalization and transformation, call-traffic analysis, dial-peer optimization, report generation, and preparing prioritized groups of phone numbers for the operator's workflow.
 
 The project was used in a small telecommunications operator's working environment. Results were returned through a semi-automated process under the developer's supervision; the system did not autonomously apply production routing changes without human oversight.
 
