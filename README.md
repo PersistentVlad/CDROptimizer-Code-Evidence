@@ -31,9 +31,9 @@ The implementation is a modular C#/.NET Framework 4.8 solution. The supplied sou
 
 **Software Developer / Data Integration Specialist (Sole Developer).**
 
-The applicant independently designed, implemented and maintained the system's software components and end-to-end data workflow. Responsibilities included CDR ingestion, source-specific parsing, data normalization and transformation, call-traffic analysis, dial-peer optimization, report generation, and preparing prioritized groups of phone numbers for the operator's workflow.
+The applicant independently conceived, designed, implemented and maintained the system's software components and end-to-end data workflow. Responsibilities covered both building the analytical tool and personally carrying out the operational data analysis. This included ingesting CDR datasets, parsing and normalizing source records, analyzing call-traffic data, examining metrics such as ASR and ACD and caller activity patterns, interpreting analytical reports, reviewing dial-peer optimization results, and preparing prioritized groups of phone numbers for the operator's workflow.
 
-The project was used in a small telecommunications operator's working environment. Results were returned through a semi-automated process under the developer's supervision; the system did not autonomously apply production routing changes without human oversight.
+The applicant therefore performed both sides of the work: developing the system used to process and analyze the data, and directly analyzing the actual CDR data to produce and interpret operational results. The project was used in a small telecommunications operator's working environment. Results were returned through a semi-automated process under the developer's supervision; the system did not autonomously apply production routing changes without human oversight.
 
 This role and operational context are applicant-provided. The archives provide technical evidence of source structure and implementation, not independent proof of employment or authorship.
 
