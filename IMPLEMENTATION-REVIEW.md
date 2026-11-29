@@ -4,7 +4,7 @@
 
 **Applicant-provided operational context:** CDR Optimizer System was used in the working telecommunications infrastructure of a small operator. CDR call logs were exported as CSV files, typically 0.2–2.0 GB per input file. The system processed and analyzed those files and produced a structured, ordered set of phone-number groups with priorities. Results were returned to the operator's environment through a semi-automated workflow under the developer's supervision.
 
-The source code supports the existence of a CDR ingestion, parsing, aggregation, analytics, reporting and dial-peer optimization toolchain. The specific production context, file-size range and supervised operational procedure are based on the developer's account and are not independently measurable from the code archives. The applicant's stated role was **Software Developer / Data Integration Specialist (Sole Developer)**, with responsibility for the software implementation, data integration, data transformation and analytical workflow.
+The source code supports the existence of a CDR ingestion, parsing, aggregation, analytics, reporting and dial-peer optimization toolchain. The specific production context, file-size range and supervised operational procedure are based on the developer's account and are not independently measurable from the code archives. The applicant's stated role was **Software Developer / Data Integration Specialist (Sole Developer)**. They conceived, designed and implemented the system and also personally performed the operational analysis of the CDR datasets: examining call-traffic metrics and patterns, interpreting analytical reports, reviewing dial-peer optimization results, and preparing prioritized phone-number groups.
 
 ## 2. Solution structure
 
@@ -91,4 +91,4 @@ The solution references .NET Framework 4.8 in its project configuration. Avoid a
 
 ## 8. Evidence interpretation
 
-The source establishes implemented code paths and project structure. Operational file sizes (0.2–2.0 GB), use by a small telecommunications operator, the applicant's sole-developer responsibility for software development, data integration and analytics, and supervised semi-automated application of results are applicant-provided context. The archives do not contain production CDR exports or operational telemetry, and this repository deliberately does not publish sensitive call data.
+The source establishes implemented code paths and project structure. Operational file sizes (0.2–2.0 GB), use by a small telecommunications operator, the applicant's role as sole developer who both built the system and personally analyzed the operational CDR data, and supervised semi-automated application of results are applicant-provided context. The archives do not contain production CDR exports or operational telemetry, and this repository deliberately does not publish sensitive call data.
