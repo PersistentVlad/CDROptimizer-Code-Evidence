@@ -6,7 +6,7 @@ The supplied archives support claims about source structure, project configurati
 
 The following details are based on the developer's account and are not independently established by the archives:
 
-- the developer was the sole developer and independently handled the software development, data integration and analytics responsibilities;
+- the applicant was the **Software Developer / Data Integration Specialist** and the sole developer, responsible for software development, data integration, data transformation and analytics;
 - the system was used in the working infrastructure of a small telecommunications operator;
 - input CDR CSV files typically ranged from 0.2 GB to 2.0 GB;
 - results were returned to the operator's environment as structured, ordered groups of phone numbers with priorities;
