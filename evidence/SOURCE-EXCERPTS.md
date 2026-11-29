@@ -1,6 +1,6 @@
 # Selected Source Excerpts
 
-The excerpts below are transcribed from the supplied `WS(1).zip` source archive. Paths and line numbers refer to the files inside that archive. They are intentionally limited to small sections that demonstrate relevant implementation patterns; the full proprietary source is not republished here.
+The excerpts below are transcribed from the supplied `WS.zip` source archive. Paths and line numbers refer to the files inside that archive. They are intentionally limited to small sections that demonstrate relevant implementation patterns; the full proprietary source is not republished here.
 
 ## 1. Parallel CDR line processing
 
